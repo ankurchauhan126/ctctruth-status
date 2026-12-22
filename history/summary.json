@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1833,
-    "timeDay": 1867,
-    "timeWeek": 1664,
-    "timeMonth": 1839,
-    "timeYear": 1833,
+    "time": 1835,
+    "timeDay": 1911,
+    "timeWeek": 1656,
+    "timeMonth": 1831,
+    "timeYear": 1835,
     "dailyMinutesDown": {}
   },
   {
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 412,
-    "timeDay": 484,
-    "timeWeek": 394,
-    "timeMonth": 375,
-    "timeYear": 412,
+    "time": 409,
+    "timeDay": 279,
+    "timeWeek": 389,
+    "timeMonth": 374,
+    "timeYear": 409,
     "dailyMinutesDown": {}
   },
   {
@@ -47,9 +47,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1707,
-    "timeDay": 1924,
-    "timeWeek": 1934,
-    "timeMonth": 1733,
+    "timeDay": 1693,
+    "timeWeek": 1955,
+    "timeMonth": 1749,
     "timeYear": 1707,
     "dailyMinutesDown": {}
   }
